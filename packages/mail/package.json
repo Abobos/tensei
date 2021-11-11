@@ -9,9 +9,9 @@
   ],
   "typings": "./build/types/index.d.ts",
   "scripts": {
-    "dev": "tsc --watch",
+    "dev": "node init && tsc --watch",
     "test": "node japaFile.js",
-    "build": "tsc && yarn copy:files",
+    "build": "node init && tsc && yarn copy:files",
     "format": "prettier --write .",
     "copy:files": "copyfiles src/templates/* build/"
   },
