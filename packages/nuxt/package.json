@@ -1,6 +1,6 @@
 {
   "name": "@tensei/nuxt",
-  "version": "0.9.9",
+  "version": "0.10.0",
   "main": "./build/index.js",
   "license": "MIT",
   "types": "./build/index.d.ts",
@@ -9,8 +9,8 @@
   ],
   "scripts": {
     "prettier": "prettier --write './**/*.{js,json,ts,css}'",
-    "build": "tsc --p tsconfig.json",
-    "dev": "tsc --watch --p tsconfig.json",
+    "build": "node init && tsc --p tsconfig.json",
+    "dev": "node init && tsc --watch --p tsconfig.json",
     "test": "jest --verbose --runInBand --forceExit"
   },
   "dependencies": {

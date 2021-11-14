@@ -1,6 +1,6 @@
 {
   "name": "@tensei/core",
-  "version": "0.9.9",
+  "version": "0.10.0",
   "main": "./build/index.js",
   "types": "./typings/tensei.d.ts",
   "license": "MIT",
@@ -15,17 +15,17 @@
   },
   "scripts": {
     "prettier": "prettier --write './**/*.{js,json,ts,css}'",
-    "build": "tsc --p tsconfig.json && yarn copy:files",
-    "dev": "tsc --watch --p tsconfig.json",
+    "build": "node init && tsc --p tsconfig.json && yarn copy:files",
+    "dev": "node init && tsc --watch --p tsconfig.json",
     "copy:files": "copyfiles welcome.html build/"
   },
   "dependencies": {
     "@mikro-orm/core": "^4.3.2",
     "@slynova/flydrive": "^1.0.3",
-    "@tensei/auth": "^0.9.9",
-    "@tensei/common": "^0.9.9",
-    "@tensei/mail": "^0.9.9",
-    "@tensei/orm": "^0.9.9",
+    "@tensei/auth": "^0.10.0",
+    "@tensei/common": "^0.10.0",
+    "@tensei/mail": "^0.10.0",
+    "@tensei/orm": "^0.10.0",
     "@types/bcryptjs": "^2.4.2",
     "@types/body-parser": "^1.19.0",
     "@types/classnames": "^2.2.10",

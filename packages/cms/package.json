@@ -1,6 +1,6 @@
 {
   "name": "@tensei/cms",
-  "version": "0.9.9",
+  "version": "0.10.0",
   "main": "./build/index.js",
   "license": "MIT",
   "types": "./build/index.d.ts",
@@ -10,20 +10,20 @@
   ],
   "scripts": {
     "prettier": "prettier --write './**/*.{js,json,ts,tsx,css}'",
-    "dev-server": "tsc --project tsconfig.server.json --watch",
-    "dev": "concurrently 'npm:dev-client' 'npm:dev-server'",
-    "build-server": "tsc --project tsconfig.server.json && yarn copy-files",
+    "dev-server": "node init && tsc --project tsconfig.server.json --watch",
+    "dev": "node init && concurrently 'npm:dev-client' 'npm:dev-server'",
+    "build-server": "node init && tsc --project tsconfig.server.json && yarn copy-files",
     "copy-files": "copyfiles -u 1 plugin/template/index.mustache build/",
-    "dev-client": "webpack --config=node_modules/laravel-mix/setup/webpack.config.js --stats=errors-only --watch",
-    "build-client": "cross-env NODE_ENV=production webpack --config=node_modules/laravel-mix/setup/webpack.config.js",
-    "build": "yarn build-server && yarn build-client"
+    "dev-client": "node init && webpack --config=node_modules/laravel-mix/setup/webpack.config.js --stats=errors-only --watch",
+    "build-client": "node init && cross-env NODE_ENV=production webpack --config=node_modules/laravel-mix/setup/webpack.config.js",
+    "build": "node init && yarn build-server && yarn build-client"
   },
   "devDependencies": {
     "@babel/plugin-proposal-class-properties": "^7.12.1",
     "@babel/plugin-proposal-object-rest-spread": "^7.12.1",
     "@babel/preset-react": "^7.12.7",
     "@babel/preset-typescript": "^7.12.7",
-    "@tensei/components": "^0.9.9",
+    "@tensei/components": "^0.10.0",
     "@types/axios": "^0.14.0",
     "@types/classnames": "^2.2.11",
     "@types/passport": "^1.0.7",
@@ -67,14 +67,14 @@
     "access": "public"
   },
   "dependencies": {
-    "@tensei/core": "^0.9.9",
+    "@tensei/core": "^0.10.0",
     "@tensei/eui": "1.0.1",
-    "@tensei/mail": "^0.9.9",
+    "@tensei/mail": "^0.10.0",
     "@types/csurf": "^1.11.0",
     "@types/express-session": "^1.17.3",
     "csurf": "^1.11.0",
     "express-session": "^1.17.1",
-    "express-session-mikro-orm": "^0.9.9",
+    "express-session-mikro-orm": "^0.10.0",
     "moment": "^2.29.1",
     "passport": "^0.4.1",
     "passport-local": "^1.0.0",

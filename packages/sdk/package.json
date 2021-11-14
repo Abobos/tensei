@@ -1,6 +1,6 @@
 {
   "name": "@tensei/sdk",
-  "version": "0.9.9",
+  "version": "0.10.0",
   "license": "MIT",
   "main": "./build/index.js",
   "module": "./build/index.js",
@@ -16,9 +16,9 @@
   ],
   "scripts": {
     "prettier": "prettier --write './**/*.{js,json,ts,css}'",
-    "dev": "tsc --watch",
+    "dev": "node init && tsc --watch",
     "test": "jest --verbose --runInBand --forceExit",
-    "build": "siroc build -i src/index.ts -o build/index.js -f cjs && node scripts/build-types.js"
+    "build": "node init && siroc build -i src/index.ts -o build/index.js -f cjs && node scripts/build-types.js"
   },
   "dependencies": {
     "@types/axios": "^0.14.0",
