@@ -17,8 +17,8 @@
     "prettier": "prettier --write './**/*.{js,json,ts,css}'",
     "test": "jest --verbose --runInBand --forceExit",
     "test:watch": "jest --watchAll",
-    "build": "exit 0",
-    "dev": "exit 0",
+    "build": "node init && exit 0",
+    "dev": "node init && exit 0",
     "clean": "exit 0"
   },
   "dependencies": {

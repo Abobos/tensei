@@ -8,8 +8,8 @@
   ],
   "scripts": {
     "prettier": "prettier --write './**/*.{js,json,ts,css}'",
-    "build": "tsc && node scripts/build-default-types.js",
-    "dev": "tsc --watch"
+    "build": "node init && tsc && node scripts/build-default-types.js",
+    "dev": "node init && tsc --watch"
   },
   "dependencies": {
     "@mikro-orm/core": "^4.3.2"

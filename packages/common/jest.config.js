@@ -5,4 +5,4 @@ module.exports = {
     '<rootDir>/src/__tests__/helpers',
     '<rootDir>/build'
   ]
-}
+};
