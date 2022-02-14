@@ -10,8 +10,8 @@
     "access": "public"
   },
   "scripts": {
-    "build": "exit 0",
-    "dev": "exit 0"
+    "build": "node init && exit 0",
+    "dev": "node init && exit 0"
   },
   "dependencies": {
     "@types/express-session": "^1.17.3",

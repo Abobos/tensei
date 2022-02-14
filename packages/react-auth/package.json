@@ -12,9 +12,9 @@
   ],
   "scripts": {
     "prettier": "prettier --write './**/*.{js,json,ts,css}'",
-    "dev": "tsc --watch",
+    "dev": "node init && tsc --watch",
     "test": "jest --verbose --runInBand --forceExit",
-    "build": "tsc -p tsconfig.build.json"
+    "build": "node init && tsc -p tsconfig.build.json"
   },
   "dependencies": {
     "@tensei/sdk": "^0.11.5"

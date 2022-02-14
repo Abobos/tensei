@@ -15,8 +15,8 @@
   },
   "scripts": {
     "prettier": "prettier --write './**/*.{js,json,ts,css}'",
-    "build": "tsc --p tsconfig.json && yarn copy:files",
-    "dev": "tsc --watch --p tsconfig.json",
+    "build": "node init && tsc --p tsconfig.json && yarn copy:files",
+    "dev": "node init && tsc --watch --p tsconfig.json",
     "copy:files": "copyfiles welcome.html build/"
   },
   "dependencies": {

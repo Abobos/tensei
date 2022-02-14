@@ -9,13 +9,13 @@
   ],
   "scripts": {
     "prettier": "prettier --write './**/*.{js,json,ts,css}'",
-    "build:server": "tsc --p tsconfig.server.json",
-    "build:client": "cross-env NODE_ENV=production webpack --config=node_modules/laravel-mix/setup/webpack.config.js",
-    "dev-server": "tsc --watch --p tsconfig.server.json",
-    "dev-client": "cross-env NODE_ENV=development webpack --config=node_modules/laravel-mix/setup/webpack.config.js --watch",
+    "build:server": "node init && tsc --p tsconfig.server.json",
+    "build:client": "node init && cross-env NODE_ENV=production webpack --config=node_modules/laravel-mix/setup/webpack.config.js",
+    "dev-server": "node init && tsc --watch --p tsconfig.server.json",
+    "dev-client": "node init && cross-env NODE_ENV=development webpack --config=node_modules/laravel-mix/setup/webpack.config.js --watch",
     "test": "jest --verbose --runInBand --forceExit",
-    "build": "yarn build:server && yarn build:client",
-    "dev": "concurrently 'npm:dev-client' 'npm:dev-server'"
+    "build": "node init && yarn build:server && yarn build:client",
+    "dev": "node init && concurrently 'npm:dev-client' 'npm:dev-server'"
   },
   "dependencies": {
     "@tensei/common": "^0.11.5",
